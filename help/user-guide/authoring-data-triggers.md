@@ -67,7 +67,7 @@ ht-degree: 89%
 
 ## データトリガーを使用したオーサリングの概要 {#author-targeting}
 
->[!VIDEO](https://video.tv.adobe.com/v/31921)
+>[!VIDEO](https://video.tv.adobe.com/v/3509810?captions=jpn)
 
 ## AEM Screens チャネルでのターゲティングの有効化 {#enabling-targeting}
 
